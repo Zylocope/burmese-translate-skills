@@ -40,7 +40,6 @@ Then ask: *Translate this to casual Burmese: ...*
 
 - Literary rules come from studying Mya Than Tint's translation of *Gone with the Wind* (လေရူးသုန်သုန်).
 - Nonfiction rules come from studying Burmese editions of *Sapiens* and *The Subtle Art of Not Giving a F\*ck* (translated by ချမ်းမြေ့ဝင်း).
-- Some early ideas came from [Sagar](https://github.com/saturngod/Sagar) by saturngod.
 
 No book text is included, only short word examples.
 
