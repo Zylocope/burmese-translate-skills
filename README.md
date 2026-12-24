@@ -43,3 +43,7 @@ Then ask: *Translate this to casual Burmese: ...*
 - Some early ideas came from [Sagar](https://github.com/saturngod/Sagar) by saturngod.
 
 No book text is included, only short word examples.
+
+## Licence
+
+MIT. Use it, change it, share it. Just keep the licence note.
